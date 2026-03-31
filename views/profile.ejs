@@ -1,0 +1,29 @@
+<%- include('partials/navbar') %>
+<link rel="stylesheet" href="/profile.css">
+
+<div class="profile-container">
+    <div class="user-info-card">
+        <h2><%= user.username %></h2>
+        <p><b>Name:</b><%= user.fullName %></p>
+        <p><b>Bio:</b> <%= user.bio || "Not added" %></p>
+        <p><b>DOB:</b> <%= user.dob || "Not set" %></p>
+        <p><b>Address:</b> <%= user.address || "Not set" %></p>
+        <p><b>Joined:</b> <%= moment(user.createdAt).format("DD MMM YYYY") %></p>
+        <p><b>Website:</b> <%= user.website || "Not added" %></p>
+        <a href="/profile/edit" class="edit-btn">Edit Profile</a>
+
+    </div>
+
+    <h3>Your Posts</h3>
+    <div class="profile-posts">
+    <% posts.forEach(p => { %>
+        <div class="profile-post-card">
+            <h3><%= p.title %></h3>
+            <p><%= p.content %></p>
+            <p>Likes: <%= p.likes %></p>
+            <p>Shares: <%= p.shares %></p>
+        </div>
+    <% }) %>
+    
+</div>
+</div>

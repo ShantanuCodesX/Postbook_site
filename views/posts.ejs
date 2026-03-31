@@ -1,0 +1,43 @@
+<%- include('partials/navbar') %>
+
+<div class="posts-container">
+    <% posts.forEach(p => { %>
+
+    <div class="post-card">
+        <div class="post-header">
+            <b><%= p.User.username %></b>
+            <span><%= moment(p.createdAt).fromNow() %></span>
+        </div>
+        <p class="post-content"><%= p.title %></p>
+        <p class="post-content"><%= p.content %></p>
+
+        <!-- ACTION ROW -->
+        <div class="post-actions">
+            <form action="/posts/<%= p.id %>/like" method="POST">
+                <button type="submit">❤️ Like (<%= p.likes %>)</button>
+            </form>
+
+            <button>💬 Comment</button>
+
+            <form action="/posts/<%= p.id %>/share" method="POST">
+                <button type="submit">🔗 Share (<%= p.shares %>)</button>
+            </form>
+        </div>
+
+        <!-- COMMENTS -->
+        <div class="comments-section">
+            <% if(p.Comments && p.Comments.length > 0){ %>
+                <% p.Comments.forEach(c => { %>
+                    <p><b><%= c.User.username %></b>: <%= c.text %></p>
+                <% }) %>
+            <% } %>
+
+            <form action="/posts/<%= p.id %>/comment" method="POST">
+                <input type="text" name="text" placeholder="Write a comment...">
+                <button type="submit">Post</button>
+            </form>
+        </div>
+    </div>
+
+    <% }) %>
+</div>

@@ -1,0 +1,9 @@
+<%- include('partials/navbar') %>
+
+<h1>Edit Post</h1>
+
+<form action="/posts/<%= post.id %>/edit" method="POST">
+    <input name="title" value="<%= post.title %>" required>
+    <textarea name="content" required><%= post.content %></textarea>
+    <button type="submit">Update Post</button>
+</form>

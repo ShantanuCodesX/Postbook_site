@@ -1,0 +1,220 @@
+/* Navbar */
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #3b5998;
+    padding: 10px 20px;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+.navbar-left .app-name {
+    font-weight: bold;
+    font-size: 22px;
+    color: white;
+}
+
+.navbar-center {
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+    flex: 1;
+}
+
+.navbar-center a {
+    color: #ecf0f1;
+    text-decoration: none;
+    font-weight: 500;
+    padding: 5px 10px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.navbar-center a:hover {
+    background-color: #34495e;
+}
+
+.navbar-right form button,
+.navbar-right a {
+    background-color: #2980b9;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 5px;
+    border: none;
+    text-decoration: none;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.navbar-right form button:hover,
+.navbar-right a:hover {
+    background-color: #3498db;
+}
+
+.navbar-right form {
+    display: inline;
+}
+
+/* Page background */
+body {
+    background-color: #f0f2f5;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+/* Container center me */
+.posts-container {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 10px;
+}
+
+/* Post Card */
+.post-card {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 15px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+/* Hover effect */
+.post-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* Header */
+.post-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    color: #555;
+    font-size: 14px;
+}
+
+/* Content */
+.post-content {
+    font-size: 16px;
+    margin: 10px 0 15px 0;
+    line-height: 1.5;
+     margin-bottom: 20px; /* aur spacing */
+}
+
+
+/* Action row (updated) */
+.post-actions {
+    display: flex !important;
+    justify-content: space-between !important;
+    margin-top: 20px !important;   /* 👈 niche laane ke liye */
+    padding: 1px 0 !important;     /* 👈 patla banane ke liye */
+    border-top: 1px solid #ddd;
+}
+
+/* Buttons */
+.post-actions form {
+    flex: 1;
+}
+
+/* Buttons compact */
+.post-actions button {
+    width: 100%;
+    background: none;
+    border: none;
+    padding: 4px;       /* 👈 kam padding = slim look */
+    cursor: pointer;
+    font-size: 13px;    /* 👈 thoda chhota text */
+    border-radius: 6px;
+    transition: 0.2s;
+}
+
+/* Hover */
+.post-actions button:hover {
+    background-color: #f0f2f5;
+    border-radius: 5px;
+}
+
+/* Comments */
+.comments-section {
+    margin-top: 10px;
+}
+
+.comments-section p {
+    font-size: 14px;
+    margin: 5px 0;
+}
+
+/* Comment input */
+.comments-section form {
+    display: flex;
+    gap: 5px;
+    margin-top: 8px;
+}
+
+.comments-section input {
+    flex: 1;
+    padding: 8px;
+    border-radius: 20px;
+    border: 1px solid #ccc;
+}
+
+.comments-section button {
+    padding: 8px 12px;
+    border-radius: 20px;
+    border: none;
+    background-color: #1877f2;
+    color: white;
+    cursor: pointer;
+}
+
+.comments-section button:hover {
+    background-color: #166fe5;
+}
+
+/* New Post Page */
+.new-post-container {
+    max-width: 600px;
+    margin: 30px auto;
+    background-color: #ecf0f1;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.new-post-container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #2c3e50;
+}
+
+.new-post-container input,
+.new-post-container textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 7px;
+    border: 1px solid #bdc3c7;
+    font-size: 16px;
+    resize: none;
+}
+
+.new-post-container button {
+    width: 100%;
+    padding: 10px;
+    background-color: #2980b9;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.new-post-container button:hover {
+    background-color: #3498db;
+}

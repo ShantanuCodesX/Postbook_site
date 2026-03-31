@@ -1,0 +1,26 @@
+<link rel="stylesheet" href="/style.css">
+
+<nav class="navbar">
+    <div class="navbar-left">
+        <span class="app-name">POSTBOOK</span>
+    </div>
+
+    <div class="navbar-center">
+        <a href="/posts">Home</a>
+        <a href="/posts/new">Create Post</a>
+        <% if(session.userId){ %>
+            <a href="/profile">Profile</a>
+        <% } %>
+    </div>
+
+    <div class="navbar-right">
+        <% if(session.userId){ %>
+            <form action="/logout" method="POST">
+                <button type="submit">Logout</button>
+            </form>
+        <% } else { %>
+            <a href="/login">Login</a>
+            <a href="/signup">Signup</a>
+        <% } %>
+    </div>
+</nav>

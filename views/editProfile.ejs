@@ -1,0 +1,24 @@
+<%- include('partials/navbar') %>
+
+<link rel="stylesheet" href="/profile.css">
+
+<h1>Edit Profile</h1>
+
+<form action="/profile/edit" method="POST" class="edit-profile-form">
+    <label>Full Name:</label>
+    <input type="text" name="fullName" value="<%= user.fullName %>" required>
+
+    <label>Bio:</label>
+    <textarea name="bio" rows="3"><%= user.bio %></textarea>
+
+    <label>Website:</label>
+    <input type="url" name="website" value="<%= user.website %>">
+
+    <label>Address:</label>
+    <input type="text" name="address" value="<%= user.address %>">
+
+    <label>Date of Birth:</label>
+    <input type="date" name="dob" value="<%= user.dob %>">
+
+    <button type="submit">Update Profile</button>
+</form>
